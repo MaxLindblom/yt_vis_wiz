@@ -1,0 +1,21 @@
+[project]
+name = "yt-vis-wiz"
+version = "0.1.0"
+description = "Interactive YouTube video/playlist audio player with a live JS visualizer"
+requires-python = ">=3.10"
+dependencies = [
+    "gradio>=5.0",
+    "yt-dlp>=2024.1.0",
+    "httpx>=0.27",
+    "fastapi>=0.110",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

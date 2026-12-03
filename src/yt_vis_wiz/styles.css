@@ -1,0 +1,111 @@
+:root {
+    --audio-controls-height: 50px;
+}
+
+/* The visualizer is the background for the UI */
+#visualizer-background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+
+gradio-app {
+    background: transparent !important;
+}
+
+/*.gradio-container {
+    padding-bottom: var(--audio-controls-height) !important;
+}*/
+
+#visualizer-background canvas#audio-visualizer {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    display: block;
+    background: black;
+}
+
+#audio-player .html-container {
+    padding: 0;
+}
+
+#audio-player audio {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0.3em 0.3em 1em black;
+    border-radius: 0;
+    filter: invert(1);
+}
+
+#audio-player audio::-webkit-media-controls-enclosure,
+#audio-player audio::-webkit-media-controls-panel {
+    border-radius: 0;
+}
+
+#audio-title {
+    position: fixed;
+    bottom: var(--audio-controls-height);
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 0.3em 0.6em;
+    box-sizing: border-box;
+    color: white;
+    text-shadow: 0 0 0.4em black;
+    font-size: 1.4em;
+    text-align: center;
+    pointer-events: none;
+}
+
+#upcoming-label {
+    font-weight: 600;
+    font-size: 1.2em;
+    margin-bottom: 1em;
+}
+
+#upcoming-thumbnails {
+    display: flex;
+    justify-content: space-between;
+    max-width: 500px;
+}
+
+.upcoming-thumbnail {
+    width: 120px;
+    height: 90px;
+    cursor: pointer;
+}
+
+.upcoming-thumbnail:hover {
+    opacity: 0.8;
+}
+
+.upcoming-thumbnail .video-caption {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+#now-playing-thumbnail {
+    display: flex;
+    align-items: center;
+    gap: 0.75em;
+}
+
+#now-playing-thumbnail img {
+    width: 150px;
+    height: 112.5px;
+    object-fit: cover;
+    border-radius: 0.3em;
+}
+
+#now-playing-thumbnail .now-playing-caption {
+    font-weight: 600;
+}
+
+footer {
+    display: none !important;
+}
